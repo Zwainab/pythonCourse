@@ -1,1 +1,12 @@
-zaianb
+
+#age=3
+#if(age<=2):
+   # print("Niser",2)
+#else:
+   # print("no baby in system")
+
+print("a: الرجاء إدخال قيمة","\n")
+a =int(input())
+b =int(input("b: الرجاء إدخال قيمة"))
+s=a+b
+print(" مجموع bوa يساوي:",s)
